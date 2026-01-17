@@ -1,0 +1,50 @@
+/* Card Component Styles */
+
+.card {
+  background-color: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transition: all var(--transition-base);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hoverable variant */
+.card--hoverable {
+  cursor: pointer;
+}
+
+.card--hoverable:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+/* Card Header */
+.card__header {
+  padding: var(--spacing-6);
+  border-bottom: var(--border-width-thin) solid var(--color-neutral-200);
+  background-color: var(--color-neutral-50);
+}
+
+/* Card Body */
+.card__body {
+  padding: var(--spacing-6);
+  flex: 1;
+}
+
+/* Card Footer */
+.card__footer {
+  padding: var(--spacing-6);
+  border-top: var(--border-width-thin) solid var(--color-neutral-200);
+  background-color: var(--color-neutral-50);
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .card__header,
+  .card__body,
+  .card__footer {
+    padding: var(--spacing-4);
+  }
+}

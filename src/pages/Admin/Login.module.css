@@ -1,0 +1,108 @@
+/* Login Page Styles */
+
+.loginContainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-primary-600) 0%, var(--color-primary-700) 100%);
+  padding: var(--spacing-4);
+}
+
+.loginWrapper {
+  width: 100%;
+  max-width: 420px;
+}
+
+.loginHeader {
+  text-align: center;
+  margin-bottom: var(--spacing-8);
+  color: white;
+}
+
+.loginTitle {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-2);
+  color: white;
+}
+
+.loginSubtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-primary-100);
+  margin: 0;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-5);
+}
+
+.loginButton {
+  width: 100%;
+  margin-top: var(--spacing-2);
+}
+
+.errorMessage {
+  padding: var(--spacing-3) var(--spacing-4);
+  background-color: var(--color-error-light);
+  color: var(--color-error);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  border-left: 4px solid var(--color-error);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.errorMessage::before {
+  content: '⚠';
+  font-size: var(--font-size-lg);
+}
+
+.demoCredentials {
+  margin-top: var(--spacing-6);
+  padding: var(--spacing-4);
+  background-color: var(--color-info-light);
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--color-info);
+}
+
+.demoCredentials h4 {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-info);
+  margin-bottom: var(--spacing-2);
+}
+
+.demoCredentials p {
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-700);
+  margin-bottom: var(--spacing-1);
+}
+
+.demoCredentials small {
+  font-size: var(--font-size-xs);
+  color: var(--color-neutral-500);
+  font-style: italic;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .loginContainer {
+    padding: var(--spacing-6) var(--spacing-4);
+  }
+
+  .loginWrapper {
+    max-width: 100%;
+  }
+
+  .loginTitle {
+    font-size: var(--font-size-2xl);
+  }
+
+  .loginHeader {
+    margin-bottom: var(--spacing-6);
+  }
+}
